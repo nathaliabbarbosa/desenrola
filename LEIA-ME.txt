@@ -1,0 +1,80 @@
+DESENROLA. — versão 1.0
+Organize o tempo. Aproveite a vida.
+
+1. TESTAR NO COMPUTADOR
+Extraia o ZIP e abra index.html em um navegador comum. O funcionamento de
+arquivos locais e seu armazenamento varia entre navegadores. Use apenas dados
+experimentais até publicar a aplicação em HTTPS. No menu Ajustes há um plano
+de demonstração opcional. Para instalar no iPhone, siga a seção 2.
+
+2. PUBLICAR GRATUITAMENTE NO GITHUB PAGES
+- Crie uma conta gratuita no https://github.com/ (se não tiver).
+- Crie um repositório público chamado desenrola; pode marcar Add a README.
+- Em Code > Add file > Upload files, envie os arquivos extraídos index.html,
+  manifest.webmanifest, sw.js, icon-192.png, icon-512.png e .nojekyll, todos na
+  raiz do repositório. Não envie o ZIP como arquivo único. Se quiser, envie este
+  guia também. Confirme com Commit changes.
+- Em Settings > Pages, em Build and deployment > Source, escolha Deploy from
+  a branch. Selecione main e / (root) e clique Save.
+- Após a publicação, a tela Pages mostra o endereço do site. Em geral, é
+  https://SEU-USUARIO.github.io/desenrola/ (use o endereço que aparecer).
+- Não publique seus backups, registros, áudios ou planejamentos pessoais no
+  repositório. Apenas os arquivos da aplicação são públicos.
+- Guia oficial: https://docs.github.com/en/pages/quickstart
+
+3. INSTALAR NO IPHONE
+Abra o endereço publicado no Safari. Toque Compartilhar > Adicionar à Tela de
+Início. Ative Abrir como App Web, se disponível, e toque Adicionar. O ícone
+vermelho do Desenrola aparecerá na tela inicial. Acesse preferencialmente sempre
+pelo mesmo ícone e endereço. A aplicação possui manifesto e service worker
+para cache offline; a primeira abertura necessita de internet. A instalação
+não foi testada em um iPhone físico neste ambiente.
+Guia Apple: https://support.apple.com/en-lamr/guide/iphone/iphea86e5236/ios
+
+4. ORGANIZAR SEU DIA
+- Hoje > Ajustar dia: estabeleça os horários inicial e final.
+- Importar plano: copie o comando para o ChatGPT e envie junto com seu áudio.
+  Copie a resposta JSON para o Desenrola e importe. O comando inclui durações
+  aprendidas quando houver. Não há API de IA nem transcrição própria; também
+  pode ditar listas simples no teclado do iPhone, uma tarefa por linha.
+- Formato simples: Lavar louça | 35 | alta | Casa
+- Nova tarefa: defina categoria, prioridade, duração, horário fixo, prazo,
+  dependência e se pode ocorrer em paralelo. Pausa protegida requer horário fixo.
+- O planejamento usa regras de prazo e prioridade, reserva intervalos fixos
+  e sinaliza conflitos; não é um otimizador matemático de agendas. Revise o plano
+  e ajuste as estimativas quando necessário. Tarefas fixas conflitantes não são
+  automaticamente movidas. A previsão é recalculada durante a execução.
+- Iniciar cronometra; Pausar interrompe; Concluir grava o horário real do check.
+  Sem iniciar, o tempo real fica desconhecido e pode ser informado em Editar.
+- Só um cronômetro principal roda por vez; tarefas paralelas podem rodar juntas.
+- Pendências: traz tarefas para o dia escolhido sem apagar o registro anterior.
+- Histórico: filtre por dia, semana ou mês. O tempo medido de tarefas paralelas
+  pode se sobrepor; não equivale necessariamente ao tempo decorrido no relógio.
+- Aprendizado: mediana de durações reais registradas com o mesmo nome; na
+  importação, pode optar por substituir a estimativa pelo valor aprendido.
+- Ajustes: personalize categorias e cores, cadastre rotinas diárias, semanais
+  ou de segunda a sexta. Rotinas são geradas quando o dia é aberto, não em segundo
+  plano. Não há alertas push nem integração automática de calendário nesta versão.
+
+5. MEMÓRIA E BACKUP
+- Os dados são armazenados no localStorage do navegador/aplicativo no dispositivo.
+  Não são enviados a um servidor, nem sincronizados automaticamente com iCloud.
+- Ajustes > Exportar backup gera JSON completo. Salve em Arquivos/iCloud Drive.
+  Restaurar backup substitui os dados atuais, após confirmação. Exportar CSV
+  gera tabela para análise, mas não serve para restaurar o aplicativo.
+- Faça backups frequentes e antes de mudar de endereço, aparelho ou instalação.
+  O sistema pode apagar dados locais; solicitar armazenamento persistente ajuda
+  quando o navegador permite, mas não garante preservação indefinida.
+- O relógio de uma tarefa em andamento utiliza a hora de início registrada; se
+  você fechar e reabrir a página, ele contará o tempo decorrido até pausar.
+- A versão de teste e a versão hospedada podem usar áreas de armazenamento
+  diferentes. Exporte e restaure o backup para migrar, se necessário.
+
+6. TESTES E LIMITAÇÕES
+Interface testada em Chromium com viewport de celular e armazenamento simulado:
+importação, regras de dependência/paralelismo, conclusão com cronômetro,
+rotinas, histórico, adiar/recuperar, exportação e restauração de backup. O ambiente
+bloqueou navegação por arquivo e localhost; instalação HTTPS, armazenamento
+real entre sessões, cache offline e Safari/iPhone físico ainda precisam de teste.
+O código não exige mensalidade nem API paga. A hospedagem gratuita precisa ser
+configurada pelo titular da conta. Não existe URL pública criada automaticamente.
